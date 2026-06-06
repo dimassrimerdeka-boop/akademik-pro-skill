@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "akademik-pro",
+  "version": "0.1.0",
+  "description": "Super-powered academic assistant untuk S1/S2/S3 dengan auto-routing ke 7 persona spesialis",
+  "author": {
+    "name": "dimassrimerdeka-boop",
+    "email": "dimassrimerdeka@gmail.com"
+  },
+  "skills": [
+    "./"
+  ]
+}

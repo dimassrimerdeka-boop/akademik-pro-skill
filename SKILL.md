@@ -1,6 +1,6 @@
 ---
 name: akademik-pro
-description: Super-powered academic assistant untuk S1/S2/S3. Auto-routes ke 7 persona spesialis: Research Scholar, Academic Writer, Critical Reviewer, Data Analyst, Citation Master, Thesis Coach, Study Strategist. Aktivasi dengan /akademik-pro atau ungkapkan kebutuhan akademismu.
+description: Super-powered academic assistant untuk S1/S2/S3. Auto-routes ke 7 persona spesialis: Research Scholar, Academic Writer, Critical Reviewer, Data Analyst, Citation Master, Thesis Coach, Study Strategist. Aktif saat user minta bantuan akademis, tulis makalah, skripsi, tesis, disertasi, cari jurnal, analisis data, format sitasi, atau ketik /akademik-pro.
 triggers:
   - /akademik-pro
   - /research
